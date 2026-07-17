@@ -1,0 +1,14 @@
+{
+  "vocab_size": 16000,
+  "max_seq_length": 64,
+  "n_heads": 4,
+  "head_dim": 32,
+  "dim": 128,
+  "window_size": 32,
+  "n_layers": 3,
+  "dropout": 0.1,
+  "pad_token_id": 0,
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "gradient_checkpointing": false
+}

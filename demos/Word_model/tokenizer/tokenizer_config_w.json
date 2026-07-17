@@ -1,0 +1,11 @@
+{
+  "tokenizer_type": "word",
+  "vocab_size": 8000,
+  "min_frequency": 2,
+  "pad_token_id": 0,
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "unk_token_id": 3,
+  "training_dataset": "JeanKaddour/minipile",
+  "training_samples": 1000000
+}
